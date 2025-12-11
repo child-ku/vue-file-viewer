@@ -24,6 +24,7 @@
                 <option value="png">PNG图片</option>
                 <option value="mp4">MP4视频</option>
                 <option value="mp3">MP3音频</option>
+                <option value="xmind">XMind脑图</option>
               </select>
             </div>
             <input
@@ -174,7 +175,8 @@ export default {
         pdf: window.location.origin + '/fileTest/pdf.pdf',
         png: window.location.origin + '/fileTest/pic.png',
         pptx: window.location.origin + '/fileTest/ppt.pptx',
-        docx: window.location.origin + '/fileTest/word.docx'
+        docx: window.location.origin + '/fileTest/word.docx',
+        xmind: window.location.origin + '/fileTest/test.xmind'
       }
     }
   },

@@ -7,7 +7,8 @@
 -->
 <template>
   <div>
-    <vue-file-viewer shoHead/>
+    <input type="file" @change="handleFileChange" accept=".xmind" />
+    <vue-file-viewer shoHead :file="testFile"/>
   </div>
 </template>
 
@@ -18,8 +19,14 @@ export default {
     VueFileViewer
   },
   data() {
-    return {}
+    return {
+      testFile: null
+    }
   },
-  methods: {}
+  methods: {
+    handleFileChange(e) {
+      this.testFile = e.target.files[0]
+    }
+  }
 }
 </script>
