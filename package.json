@@ -14,7 +14,7 @@
     "packages",
     "lib"
   ],
-  "main": "lib/index",
+  "main": "docs/index.html",
   "scripts": {
     "serve": "cross-env NODE_OPTIONS=--openssl-legacy-provider vue-cli-service serve  --mode dev --open",
     "build": "cross-env NODE_OPTIONS=--openssl-legacy-provider vue-cli-service build --mode pro",

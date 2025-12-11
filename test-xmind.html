@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XMind Viewer Test</title>
+  <script src="https://cdn.jsdelivr.net/npm/vue@2.6.14/dist/vue.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.0/dist/jszip.min.js"></script>
+  <script src="./docs/static/js/index.f0ffebef.js"></script>
+</head>
+<body>
+  <div id="xmind-container" style="width: 100%; height: 80vh;"></div>
+  <script>
+    // 使用Vue挂载组件
+    new Vue({
+      el: '#xmind-container',
+      template: '<vue-file-viewer :file="{ url: \'./public/fileTest/example.xmind\', type: \'xmind\' }" />'
+    });
+  </script>
+</body>
+</html>

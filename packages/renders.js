@@ -10,6 +10,7 @@ import renderMusic from './vendors/audio'
 import renderOfficeOnline from './vendors/officeOnline'
 import renderError from './vendors/error'
 import renderNotFind from './vendors/notFind'
+import renderXmind from './vendors/xmind'
 
 // 假装构造一个vue的渲染容器
 const VueWrapper = (el) => ({
@@ -103,6 +104,14 @@ const handlers = [
     handler: async (buffer, target) => {
       renderMusic(buffer, target)
       return VueWrapper(target)
+    }
+  },
+  // XMind思维导图预览
+  {
+    parentType: 'xmind',
+    accepts: ['xmind'],
+    handler: async (buffer, target) => {
+      return renderXmind(buffer, target)
     }
   },
   {

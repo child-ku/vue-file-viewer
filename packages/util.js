@@ -198,6 +198,10 @@ export function generateFilenameFromBlob(blob) {
     'audio/mp3': 'mp3',
     'audio/wav': 'wav',
     'audio/ogg': 'ogg',
+    // XMind
+    'application/x-xmind': 'xmind',
+    'application/vnd.xmind.xmind': 'xmind',
+    'application/zip': 'xmind'
   }
 
   // 取出扩展名，如果找不到则用 bin 作为默认
